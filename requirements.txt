@@ -1,0 +1,8 @@
+PyQt6
+pynput
+pywin32
+Pillow
+pymupdf
+pdf2docx
+python-docx
+pystray
